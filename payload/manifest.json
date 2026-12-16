@@ -1,13 +1,13 @@
 {
   "game": "Endless Black Song",
   "exe_name": "EndlessBlackSong.exe",
-  "exe_size": 860776960,
-  "original_sha256": "964262ac94d8ed4ca1f616da1247101fc9e5459ad3612e1a26a7e22b9d71e6d8",
-  "patched_sha256": "e8e12ad55870ede3e8f66c9abb5e49205cd1ed8aa3fa13a900811c04be849660",
+  "exe_size": 860768768,
+  "original_sha256": "9a0d3115c5b4a29459da8147400412a6dab03a9129b1f012960cb7dbc0f8223f",
+  "patched_sha256": "197e09077d5ff4b3e755c15063c1f8d7ffc4d3a2eddac0855e1b36cd0b116500",
   "hunks": [
     {
       "path": "www/data/EndingCredits.txt",
-      "offset": 419351216,
+      "offset": 419351036,
       "length": 1487,
       "original_sha256": "04b6322137ffcac19f48944194abdb6c1be0f43f5c92892ce7231b71499e8aac",
       "patched_sha256": "559bf9210f02c56052d912720212a5207cce30497710a58986aa40e7a6c3a87b",
@@ -16,7 +16,7 @@
     },
     {
       "path": "www/data/System.json",
-      "offset": 421539977,
+      "offset": 421539797,
       "length": 2169,
       "original_sha256": "9056be6f8197bcfeaf50775af65c0d931a1f71b3bfdee2e4337bdbfecd498a12",
       "patched_sha256": "061d9714f7a0dd84b4138f6e9521e4d731c68e746c82fb32b75e49cea01dfb53",
@@ -25,7 +25,7 @@
     },
     {
       "path": "www/data/System.json",
-      "offset": 421542206,
+      "offset": 421542026,
       "length": 3859,
       "original_sha256": "ab6548f08dfb6e5d2bdd1acfc01d7dffdfbddb0ada9cbadc0dfef8f216ba21b2",
       "patched_sha256": "42318b8d294ce8239063b3baf626f66b6834e6d8cba7c79b3a33673dc566a179",
@@ -34,7 +34,7 @@
     },
     {
       "path": "www/js/plugins/MadeWithMv.js",
-      "offset": 845396778,
+      "offset": 845390454,
       "length": 39,
       "original_sha256": "6b230f39fb863e12b6c8d310c6b7ed05e3712c9a0a0bde979800065fca15cad8",
       "patched_sha256": "7dc9d0d2068a5534a2e89ea9bd51b7736eafc5fe30b8fd3aab2ef245bc2c47a0",
@@ -43,16 +43,16 @@
     },
     {
       "path": "www/js/plugins.js",
-      "offset": 845973695,
+      "offset": 845967381,
       "length": 57471,
-      "original_sha256": "db8469f6d04a89c8ecb6fe26efd93e1a30d2de01bd38f52291465e2e5de05d87",
-      "patched_sha256": "4b961c539e967b6116ef028e6d2af2ad21d74a41f64a1a5056a587a18a87483f",
+      "original_sha256": "5cefce8289b662f2cd42ab40c406bc0f92599c3fdd681b17bdd6499656a1cf15",
+      "patched_sha256": "6edcb7e3050d2bb197878f28219ba8e8dd85b6e249d32fc3ee5ec4f72c9c348d",
       "file": "hunks/0005.bin",
       "original_file": "hunks/0005.orig.bin"
     },
     {
       "path": "www/js/rpg_scenes.js",
-      "offset": 846680165,
+      "offset": 846673851,
       "length": 39,
       "original_sha256": "6b230f39fb863e12b6c8d310c6b7ed05e3712c9a0a0bde979800065fca15cad8",
       "patched_sha256": "7dc9d0d2068a5534a2e89ea9bd51b7736eafc5fe30b8fd3aab2ef245bc2c47a0",
@@ -61,7 +61,7 @@
     },
     {
       "path": "www/save/locale.rpgsave",
-      "offset": 850988875,
+      "offset": 850982561,
       "length": 3,
       "original_sha256": "bbfd32d8e72a9062a10c25a239a8694c130f6d23af05b1f47dde44dea4192a03",
       "patched_sha256": "2e74d2c6086d20faccae7a95708a6a53cd7874d00c678e0a49c49d20e917fa76",

@@ -694,7 +694,7 @@ def running_remover():
 
 
 def place_remover(game):
-    source = Path(sys.executable) if getattr(sys, "frozen", False) else ROOT / "Русификатор Endless Black Song.exe"
+    source = Path(sys.executable) if getattr(sys, "frozen", False) else ROOT / "Rusifikator_Endless_Black_Song.exe"
     if not source.is_file():
         fail(
             "Перевод записан, но нет файла установщика, чтобы положить «"

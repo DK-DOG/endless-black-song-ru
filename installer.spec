@@ -30,7 +30,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name="Русификатор Endless Black Song",
+    name="Rusifikator_Endless_Black_Song",
     icon=str(root / "icon.ico"),
     debug=False,
     bootloader_ignore_signals=False,

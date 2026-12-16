@@ -1,4 +1,4 @@
-"""Build «Русификатор Endless Black Song.exe» from the installer source and payload.
+"""Build Rusifikator_Endless_Black_Song.exe from the installer source and payload.
 
 Players do not run this. It is the build command for the exe that can be
 published alongside the source.
@@ -30,7 +30,7 @@ def main():
         ],
         cwd=ROOT,
     )
-    built = ROOT / "Русификатор Endless Black Song.exe"
+    built = ROOT / "Rusifikator_Endless_Black_Song.exe"
     if not built.is_file():
         raise SystemExit("PyInstaller не создал exe.")
     print(built)
